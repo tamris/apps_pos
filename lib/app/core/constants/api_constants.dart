@@ -25,6 +25,11 @@ class ApiConstants {
   static String receiptData(int transactionId) => '/pos/transactions/$transactionId/receipt';
   static String updatePaymentMethod(int transactionId) => '/pos/transactions/$transactionId/payment-method';
 
+  // Customers & Loyalty Membership
+  static const String customerSearch = '/pos/customers/search';
+  static const String customers = '/pos/customers';
+  static String customerDetail(int id) => '/pos/customers/$id';
+
   // Open Bills
   static const String openBills = '/pos/open-bills';
   static String openBillDetail(int id) => '/pos/open-bills/$id';
@@ -56,6 +61,10 @@ class ApiConstants {
   static String adminTransactionDetail(int id) => '/admin/transactions/$id';
   static String adminVoidTransaction(int id) => '/admin/transactions/$id/void';
   static const String adminOpenBills = '/admin/open-bills';
+  static const String adminLoyaltySettings = '/admin/settings/loyalty';
+  static const String adminGeneralSettings = '/admin/settings/general';
+  static const String adminTelegramSettings = '/admin/settings/telegram';
+  static const String adminTelegramTest = '/admin/settings/telegram/test';
 
   // POS Cash Flow & Drawer Management
   static const String posCashFlowCategories = '/pos/cash-flow/categories';
