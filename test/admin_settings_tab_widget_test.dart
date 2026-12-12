@@ -140,8 +140,8 @@ void main() {
     expect(find.text('Notifikasi & Bot Telegram Owner'), findsOneWidget);
 
     // Verify Sleek Minimalist System Version Footer Strip
-    await tester.scrollUntilVisible(find.text('Noli POS v1.1.2 (Stabil)'), 200);
-    expect(find.text('Noli POS v1.1.2 (Stabil)'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Noli POS v1.1.3 (Stabil)'), 200);
+    expect(find.text('Noli POS v1.1.3 (Stabil)'), findsOneWidget);
     expect(find.text('Terhubung ke Cloud (Cloudflare)'), findsOneWidget);
     expect(find.text('Cek Update'), findsOneWidget);
 
